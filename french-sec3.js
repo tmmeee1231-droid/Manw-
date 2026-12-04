@@ -42,26 +42,26 @@ function makeBank(L){
 }
 /* Real photographic images for the 20 French lessons; one distinct photo per lesson. */
 const FRENCH_LESSON_PHOTOS = [
-  "https://proathleticsupply.com/cdn/shop/collections/ChatGPT_Image_Jan_29_2026_07_31_10_PM.png?v=1769736870",
+  "https://images.unsplash.com/photo-1543371762-62120292ff06?auto=format&fit=crop&w=1200&q=85",
   "https://images.squarespace-cdn.com/content/v1/623eff1f89d1a62f9706d35d/f8276d64-6c93-4bb9-8466-0af3ebc7a6f5/lifestyle-medicine-image.jpg",
   "https://miro.medium.com/1%2AAEJyZWxAZlUJPHb4i-GqJw.png",
   "https://lesgitesdelagardine.com/images/posts/marches-locaux-terroir.webp",
-  "https://microless.com/cdn/products/7077c81f80d0d9b3e04825868e5d0e47-hi.jpg",
-  "https://http2.mlstatic.com/D_804828-MLA110228388161_042026-C.jpg",
+  "https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1650012048722-c81295ccbe79?auto=format&fit=crop&w=1200&q=85",
   "https://ws.moe.edu.tw/001/Upload/1/relpic/7632/68918/bc2d3316-a55e-4fcf-a5dc-cfbc833bd69e%40710x470.jpg",
   "https://images.squarespace-cdn.com/content/v1/5954229fa5790add5f5c0b37/0e5e2b54-46d5-481e-9e62-702a3613748d/Learn-French-grammar-French-classes-Berkeley-Oakland-San-Francisco-Polyglottst.png",
   "https://dol.ismcdn.jp/mwimgs/0/6/-/img_06c3ca8cc3d7c0e5895755d5a1c6d080411069.jpg",
   "https://maratp.ratp.fr/app/uploads/2025/10/7.png",
-  "https://www.largus.fr/images/styles/max_1300x1300/public/images/orphea210527.jpg?itok=okhHO1it",
+  "https://images.unsplash.com/photo-1523752057293-c00f176280ce?auto=format&fit=crop&w=1200&q=85",
   "https://assets.debate.com.mx/__export/1762973681519/sites/debate/img/2025/11/10/paciente-que-le-cuenta-al-medico-sobre-su-dolor-y-problemas-de-salud-durante-la-visita-al-hospital-mujer-joven-que-se-queja-de-dolor-de-espalda-o-rinon-mientras-esta-sentada-en-la-cama-de-examen-en-el-consult.jpg_1736756755.jpg",
-  "https://www.blog-orthographique.fr/files/tenir-conjugaison-formes-cles-pieges.png",
+  "https://images.unsplash.com/photo-1704966029445-82c499aff85e?auto=format&fit=crop&w=1200&q=85",
   "https://lingualoomm.com/assets/img/New-Courses-Thumbnails/French%20A1.jpg",
-  "https://feeds.abplive.com/onecms/images/uploaded-images/2026/03/10/56eac20b10dbc8348afc7eab7947a52c17731138267501329_original.jpg?height=675&impolicy=abp_cdn&imwidth=1200",
+  "https://images.unsplash.com/photo-1488841887379-29a9388480e4?auto=format&fit=crop&w=1200&q=85",
   "https://image.tuasaude.com/media/article/qz/hi/autofagia_76233.jpg",
   "https://img-4.linternaute.com/lsfxb7YDQ6WQ0eKEiRP0Fayf9dE%3D/1500x/smart/8e0d3ce490ce4e2ab6a3b31cf7684a37/ccmcms-linternaute/83388539.jpg",
   "https://www.ratp.fr/sites/default/files/styles/scale_l/public/2024-12/page-atelier-de-maintenance-La-Courneuve_ligne-7_vignette_850x550.jpg",
   "https://cdn-user30887.skyeng.ru/uploads/69bbb16f5acbd921178711.webp",
-  "https://grassland.china.com.cn/images/2022-08/22/db4943f2-0a2e-46a0-a3bc-5361bbdf2a72.jpg"
+  "https://images.unsplash.com/photo-1524786987216-be09d854ff02?auto=format&fit=crop&w=1200&q=85"
 ];
 function makeArt(L,i){ return FRENCH_LESSON_PHOTOS[i] || FRENCH_LESSON_PHOTOS[0]; }
 lessons.forEach((L,i)=>{

@@ -170,8 +170,10 @@ function makeQuestions(L){
  }
  for(let i=0;i<20;i++){
   const f=facts[i%facts.length];
+  const other=facts[(i+2)%facts.length];
   const isTrue=i%2===0;
-  tf.push({q:(isTrue?f[2]:f[0]+' — '+facts[(i+2)%facts.length][2])+'. العبارة السابقة '+(isTrue?'صحيحة.':'غير صحيحة.'),a:isTrue?'صح':'غلط',o:truthChoices});
+  const statement=isTrue?f[2]:(f[0]+' — '+other[2]);
+  tf.push({q:'صح أم غلط؟ '+statement,a:isTrue?'صح':'غلط',o:truthChoices});
  }
  return mcq.concat(tf);
 }

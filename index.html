@@ -1289,7 +1289,7 @@ window.MANW_UPDATE_STATS=updateStats;
 </script>
 <script src="math-prep3.js?v=20261122"></script>
 <script src="french-sec3.js?v=20261204e"></script>
-<script src="nursing2.js?v=20261204b"></script>
+<script src="nursing2.js?v=20261204c"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 // MANW STORE + LOCAL OWNER PANEL. Keep the learning platform above intact.
@@ -1835,7 +1835,7 @@ window.MANW_UPDATE_STATS=updateStats;
  const chat=document.getElementById('studentChat'),chatSubject=document.getElementById('manwChatSubject');
  if(!gate||!grade||!subject)return;
  const all=()=>{
-  const names=['الأحياء','اللغة الإنجليزية','الفيزياء','الكيمياء','رياضيات تالتة إعدادي – الترم الأول',...([...subject.options].map(o=>o.value)),...(Object.values(window.MANW_CUSTOM_LESSONS||{}).map(x=>x&&x.subject).filter(Boolean))];
+  const names=['الأحياء','اللغة الإنجليزية','الفيزياء','الكيمياء','رياضيات تالتة إعدادي – الترم الأول','نساء وتوليد',...([...subject.options].map(o=>o.value)),...(Object.values(window.MANW_LESSON_META||{}).map(x=>x&&x.subject).filter(Boolean)),...(Object.values(window.MANW_CUSTOM_LESSONS||{}).map(x=>x&&x.subject).filter(Boolean))];
   return [...new Set(names)].filter(Boolean).map(n=>({value:n,label:n}));
  };
  function applyGrade(value){

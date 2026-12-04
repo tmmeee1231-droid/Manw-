@@ -497,6 +497,7 @@ header:after{background:linear-gradient(90deg,transparent,#d8a85d,#9d1029,#d8a85
   <option value="">اختار السنة الدراسية</option>
   <option value="prep3">تالتة إعدادي</option>
   <option value="secondary">تالتة ثانوي</option>
+  <option value="nursing2">تانية تمريض</option>
  </select>
 </div>
 <div class="toolbar" id="manwStudentMaterials" hidden>
@@ -1288,6 +1289,7 @@ window.MANW_UPDATE_STATS=updateStats;
 </script>
 <script src="math-prep3.js?v=20261122"></script>
 <script src="french-sec3.js?v=20261204e"></script>
+<script src="nursing2.js?v=20261204a"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 // MANW STORE + LOCAL OWNER PANEL. Keep the learning platform above intact.
@@ -1838,8 +1840,10 @@ window.MANW_UPDATE_STATS=updateStats;
  };
  function applyGrade(value){
   const prep=value==='prep3';
+  const nursing=value==='nursing2';
   const isPrepSubject=o=>/(?:تالتة|ثالثة)\s*إعدادي|3\s*(?:rd\s*)?إعدادي|3\s*(?:rd\s*)?اعدادي|3(?:rd)?\s*prep/i.test(o.value+' '+o.label) || /رياضيات.*إعدادي|رياضيات.*اعدادي/.test(o.value+' '+o.label);
-  const allowed=all().filter(o=>prep?isPrepSubject(o):!isPrepSubject(o));
+  const isNursingSubject=o=>/نساء وتوليد|تانية تمريض/.test(o.value+' '+o.label);
+  const allowed=all().filter(o=>prep?isPrepSubject(o):nursing?isNursingSubject(o):!isPrepSubject(o)&&!isNursingSubject(o));
   const previousSubject=subject.value||(window.MANW_GET_SELECTED_SUBJECT());
   subject.innerHTML='';
   allowed.forEach(o=>{const opt=document.createElement('option');opt.value=o.value;opt.textContent=o.label;subject.append(opt)});
@@ -1854,7 +1858,7 @@ window.MANW_UPDATE_STATS=updateStats;
    window.MANW_RENDER_LESSONS('');
    if(chatSubject){chatSubject.disabled=!allowed.length;chatSubject.dispatchEvent(new Event('focus'))}
    setTimeout(()=>{if(count)count.textContent=String(cards?.querySelectorAll('.lesson-card').length||0)},0);
-   gate.querySelector('h3').textContent='🎓 الصف الدراسي: '+(prep?'تالتة إعدادي':'تالتة ثانوي');
+   gate.querySelector('h3').textContent='🎓 الصف الدراسي: '+(prep?'تالتة إعدادي':nursing?'تانية تمريض':'تالتة ثانوي');
   }else{if(count)count.textContent='0';if(chatSubject)chatSubject.disabled=true}
  }
  grade.addEventListener('change',()=>{try{localStorage.setItem('manw_student_grade_v1',grade.value)}catch(e){}applyGrade(grade.value)});

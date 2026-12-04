@@ -1398,7 +1398,7 @@ window.MANW_UPDATE_STATS=updateStats;
  if(!customLessons || typeof customLessons!=='object' || Array.isArray(customLessons)) customLessons={};
  window.MANW_CUSTOM_LESSONS=customLessons;
  function allSubjectNames(){
-  return [...new Set(['الأحياء','اللغة الإنجليزية','الفيزياء','الكيمياء','رياضيات تالتة إعدادي – الترم الأول',...subjects,...Object.values(customLessons).map(x=>x&&x.subject).filter(Boolean)])];
+  return [...new Set(['الأحياء','اللغة الإنجليزية','الفيزياء','الكيمياء','رياضيات تالتة إعدادي – الترم الأول',...subjects,...Object.values(window.MANW_LESSON_META||{}).map(x=>x&&x.subject).filter(Boolean),...Object.values(customLessons).map(x=>x&&x.subject).filter(Boolean)])];
  }
  function renderSubjects(){
   const names=allSubjectNames(),active=names.filter(n=>!archivedSubjects.includes(n));

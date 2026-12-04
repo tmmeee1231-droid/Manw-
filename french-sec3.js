@@ -42,26 +42,26 @@ function makeBank(L){
 }
 /* Real photographic images for the 20 French lessons; one distinct photo per lesson. */
 const FRENCH_LESSON_PHOTOS = [
-  "https://images.unsplash.com/photo-1543371762-62120292ff06?auto=format&fit=crop&w=1200&q=85",
-  "https://images.squarespace-cdn.com/content/v1/623eff1f89d1a62f9706d35d/f8276d64-6c93-4bb9-8466-0af3ebc7a6f5/lifestyle-medicine-image.jpg",
-  "https://miro.medium.com/1%2AAEJyZWxAZlUJPHb4i-GqJw.png",
-  "https://lesgitesdelagardine.com/images/posts/marches-locaux-terroir.webp",
-  "https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=1200&q=85",
-  "https://images.unsplash.com/photo-1650012048722-c81295ccbe79?auto=format&fit=crop&w=1200&q=85",
-  "https://ws.moe.edu.tw/001/Upload/1/relpic/7632/68918/bc2d3316-a55e-4fcf-a5dc-cfbc833bd69e%40710x470.jpg",
-  "https://images.squarespace-cdn.com/content/v1/5954229fa5790add5f5c0b37/0e5e2b54-46d5-481e-9e62-702a3613748d/Learn-French-grammar-French-classes-Berkeley-Oakland-San-Francisco-Polyglottst.png",
-  "https://dol.ismcdn.jp/mwimgs/0/6/-/img_06c3ca8cc3d7c0e5895755d5a1c6d080411069.jpg",
-  "https://maratp.ratp.fr/app/uploads/2025/10/7.png",
-  "https://images.unsplash.com/photo-1523752057293-c00f176280ce?auto=format&fit=crop&w=1200&q=85",
-  "https://assets.debate.com.mx/__export/1762973681519/sites/debate/img/2025/11/10/paciente-que-le-cuenta-al-medico-sobre-su-dolor-y-problemas-de-salud-durante-la-visita-al-hospital-mujer-joven-que-se-queja-de-dolor-de-espalda-o-rinon-mientras-esta-sentada-en-la-cama-de-examen-en-el-consult.jpg_1736756755.jpg",
-  "https://images.unsplash.com/photo-1704966029445-82c499aff85e?auto=format&fit=crop&w=1200&q=85",
-  "https://lingualoomm.com/assets/img/New-Courses-Thumbnails/French%20A1.jpg",
-  "https://images.unsplash.com/photo-1488841887379-29a9388480e4?auto=format&fit=crop&w=1200&q=85",
-  "https://image.tuasaude.com/media/article/qz/hi/autofagia_76233.jpg",
-  "https://img-4.linternaute.com/lsfxb7YDQ6WQ0eKEiRP0Fayf9dE%3D/1500x/smart/8e0d3ce490ce4e2ab6a3b31cf7684a37/ccmcms-linternaute/83388539.jpg",
-  "https://www.ratp.fr/sites/default/files/styles/scale_l/public/2024-12/page-atelier-de-maintenance-La-Courneuve_ligne-7_vignette_850x550.jpg",
-  "https://cdn-user30887.skyeng.ru/uploads/69bbb16f5acbd921178711.webp",
-  "https://images.unsplash.com/photo-1524786987216-be09d854ff02?auto=format&fit=crop&w=1200&q=85"
+  "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1455390582262-044c9183a5ad?auto=format&fit=crop&w=1200&q=85"
 ];
 function makeArt(L,i){ return FRENCH_LESSON_PHOTOS[i] || FRENCH_LESSON_PHOTOS[0]; }
 lessons.forEach((L,i)=>{
@@ -90,4 +90,16 @@ if(select){
  const count=document.getElementById('lessonCount');
  if(count)count.textContent=String(lessons.length);
 }
+
+// Retry a failed French lesson photo with the next distinct course photo.
+document.addEventListener('error',function(event){
+ const img=event.target;
+ if(!img || img.tagName!=='IMG' || !img.alt || !img.alt.startsWith('صورة توضيحية لدرس')) return;
+ if(img.dataset.manwPhotoRetry) return;
+ img.dataset.manwPhotoRetry='1';
+ const current=img.getAttribute('src')||'';
+ const idx=FRENCH_LESSON_PHOTOS.indexOf(current);
+ const next=FRENCH_LESSON_PHOTOS[(idx>=0?idx+1:0)%FRENCH_LESSON_PHOTOS.length];
+ if(next && next!==current) img.src=next;
+},true);
 })();
